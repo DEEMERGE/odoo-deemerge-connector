@@ -1,16 +1,17 @@
 # -*- coding: utf-8 -*-
 {
     "name": "DEEMERGE AI Ops Agent (MCP Connector)",
-    "version": "18.0.1.0.0",
+    "version": "18.0.1.1.0",
     "category": "Productivity",
-    "summary": "Surface supplier quotes, stockout risks & PO confirmations from Outlook, Gmail, Slack, Teams & WhatsApp and draft approved orders in Odoo.",
+    "summary": "Connect Slack, Teams, Gmail, Outlook & WhatsApp threads to any installed Odoo app (CRM, Sales, Purchase, Accounting, Inventory, Project, Helpdesk) with human-approved drafts.",
     "description": """
 DEEMERGE AI Ops Agent (MCP Connector)
 =====================================
-Connect your Outlook, Gmail, Slack, Microsoft Teams, and WhatsApp threads to Odoo with strict human-in-the-loop approval:
-- Detects unraised Purchase Orders, supplier price confirmations, stockout cutoffs, and wholesale quotes.
-- Drafts Purchase Orders and Sale Orders in Odoo strictly in draft state (state='draft') via MCP.
-- Nothing is created, confirmed, or sent without explicit human approval.
+Works with any Odoo modules you already have installed — depends only on Odoo base (zero extra modules forced):
+- Dynamically detects your installed Odoo apps (CRM, Sales, Purchase, Inventory, Accounting, Manufacturing, Project, Helpdesk, Contacts, and custom models).
+- Optional admin model allowlist + per-app Read-Only vs. Approve-to-Execute permission mode.
+- Surfaces buried requests, quotes, invoices, escalations, and silent owners across Slack, Microsoft Teams, Gmail, Outlook, and WhatsApp.
+- Prepares Odoo drafts strictly after human approval — nothing is created, confirmed, or sent automatically.
 
 Try the zero-login interactive Odoo sandbox: https://www.deemerge.ai/demo?industry=ecommerce&tools=outlook,slack,odoo
 Partner program for Odoo integrators: https://www.deemerge.ai/partners
@@ -19,7 +20,7 @@ Partner program for Odoo integrators: https://www.deemerge.ai/partners
     "website": "https://www.deemerge.ai/for/ecommerce-supply",
     "support": "support@deemerge.ai",
     "license": "LGPL-3",
-    "depends": ["base", "purchase", "sale_management", "stock"],
+    "depends": ["base"],
     "data": [
         "views/res_config_settings_views.xml",
     ],

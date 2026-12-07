@@ -8,7 +8,7 @@
             <xpath expr="//form" position="inside">
                 <app data-string="DEEMERGE AI Ops" string="DEEMERGE AI Ops" name="deemerge_mcp_connector">
                     <block title="DEEMERGE Human-Approved MCP Connector" name="deemerge_mcp_block">
-                        <setting string="Workspace Connection" help="Link Odoo with your DEEMERGE workspace (Slack, Teams, Gmail, Outlook, WhatsApp -> Odoo).">
+                        <setting string="Workspace Connection" help="Connects DEEMERGE to whatever Odoo modules you already have installed — zero extra Odoo apps required.">
                             <div class="content-group mt16">
                                 <div class="row">
                                     <label for="deemerge_workspace_id" class="col-lg-4 o_light_label"/>
@@ -21,6 +21,14 @@
                                 <div class="row mt8">
                                     <label for="deemerge_mcp_endpoint" class="col-lg-4 o_light_label"/>
                                     <field name="deemerge_mcp_endpoint"/>
+                                </div>
+                                <div class="row mt8">
+                                    <label for="deemerge_allowed_models" class="col-lg-4 o_light_label"/>
+                                    <field name="deemerge_allowed_models" placeholder="Blank = auto-detect installed apps (or e.g. crm.lead,account.move,purchase.order)"/>
+                                </div>
+                                <div class="row mt8">
+                                    <label for="deemerge_installed_modules" class="col-lg-4 o_light_label"/>
+                                    <field name="deemerge_installed_modules" readonly="1"/>
                                 </div>
                             </div>
                         </setting>
