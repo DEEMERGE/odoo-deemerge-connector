@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_deemerge" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.deemerge</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="DEEMERGE AI Ops" string="DEEMERGE AI Ops" name="deemerge_mcp_connector">
+                    <block title="DEEMERGE Human-Approved MCP Connector" name="deemerge_mcp_block">
+                        <setting string="Workspace Connection" help="Link Odoo with your DEEMERGE workspace (Slack, Teams, Gmail, Outlook, WhatsApp -> Odoo).">
+                            <div class="content-group mt16">
+                                <div class="row">
+                                    <label for="deemerge_workspace_id" class="col-lg-4 o_light_label"/>
+                                    <field name="deemerge_workspace_id" placeholder="ws_..."/>
+                                </div>
+                                <div class="row mt8">
+                                    <label for="deemerge_permission_mode" class="col-lg-4 o_light_label"/>
+                                    <field name="deemerge_permission_mode"/>
+                                </div>
+                                <div class="row mt8">
+                                    <label for="deemerge_mcp_endpoint" class="col-lg-4 o_light_label"/>
+                                    <field name="deemerge_mcp_endpoint"/>
+                                </div>
+                            </div>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+</odoo>
